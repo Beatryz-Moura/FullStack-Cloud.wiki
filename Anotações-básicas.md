@@ -1,0 +1,1 @@
+Aqui serão feitas as anotações básicas das aulas de **FullStack Cloud** que estão sendo ministradas desde o dia 07/06/2021.
