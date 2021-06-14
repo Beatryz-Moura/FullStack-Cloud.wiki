@@ -1,4 +1,4 @@
-Aqui serão feitas as anotações básicas das aulas de **FullStack Cloud** que estão sendo ministradas:**
+Aqui serão feitas as anotações básicas das aulas de **FullStack Cloud** que estão sendo ministradas:
 
 > Início: 07/06/2021
 
