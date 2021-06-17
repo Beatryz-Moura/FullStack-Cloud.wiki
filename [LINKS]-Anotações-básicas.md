@@ -10,3 +10,4 @@ Alguns links úteis para iniciar:
   * Geralmente abre-se uma sala para dúvidas as 20h da noite no próprio [Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MGQwOGU2ZmYtMjYxZC00MjgyLWE2NmMtMzJmYTcwZTcyZjgy%40thread.v2/0?context=%7b%22Tid%22%3a%22cf36141c-ddd7-45a7-b073-111f66d0b30c%22%2c%22Oid%22%3a%229da08615-57cc-4f2f-99d0-29bae32e759f%22%7d).  
 * Repositório Git: [GitHub JS](https://github.com/mayconbalves/curso-avanade)
   * O meu GitHub também está sendo atualizado conforme passam as aulas.
+* Repositório Git do Liquid: [Liquid](https://github.com/Avanade/Liquid-Application-Framework)
