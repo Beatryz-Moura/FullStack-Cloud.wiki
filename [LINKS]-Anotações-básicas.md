@@ -11,3 +11,4 @@ Alguns links úteis para iniciar:
 * Repositório Git: [GitHub JS](https://github.com/mayconbalves/curso-avanade)
   * O meu GitHub também está sendo atualizado conforme passam as aulas.
 * Repositório Git do Liquid: [Liquid](https://github.com/Avanade/Liquid-Application-Framework)
+  * Liquid é uma estrutura multi-cloud criada para acelerar o desenvolvimento de microserviços nativos das nuvens, evitando ao mesmo tempo associar o seu código a provedores de nuvens específicos.
